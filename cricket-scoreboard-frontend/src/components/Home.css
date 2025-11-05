@@ -1,0 +1,316 @@
+/* Container */
+.home-container {
+  font-family: 'Poppins', sans-serif;
+  background: #e8f0fe;
+  color: #2a2a2a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+
+
+/* rest remains same */
+
+
+.hero-overlay {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.65);  /* Dark translucent overlay */
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #ff9800;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-overlay p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.cta-button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  background: #ff9800;
+  color: #111;
+  font-weight: 600;
+  padding: 0.75rem 1.8rem;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 152, 0, 0.5);
+  transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+  background: #e67e00;
+  color: #fff;
+  transform: scale(1.05);
+  outline: none;
+}
+
+.cta-button:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 480px) {
+  .hero-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .cta-button {
+    font-size: 1rem;
+    padding: 0.65rem 1.4rem;
+  }
+}
+
+/* CTA Button */
+.cta-button {
+  background: #00aaff;
+  padding: 0.85rem 2.5rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.15rem;
+  color: white;
+  gap:1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  
+  cursor: pointer;
+  box-shadow: 0 6px 15px #00aaffaa;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  font-weight: 600;
+}
+
+.cta-button:hover {
+  background: #008fcc;
+  box-shadow: 0 8px 22px #008fcccc;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding: 0 2rem;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: white;
+  padding: 2rem 1.8rem;
+  border-radius: 20px;
+  width: 280px;
+  box-shadow: 0 12px 30px rgb(0 123 255 / 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  cursor: default;
+}
+
+.feature-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 45px rgb(0 123 255 / 0.25);
+}
+
+/* Feature images styled as circles with border */
+.feature-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.25rem;
+  border: 4px solid #00aaff;
+  box-shadow: 0 8px 20px rgba(0, 170, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.feature-img:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Feature titles */
+.feature-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  color: #004a80;
+}
+
+/* Feature descriptions */
+.feature-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Match Summary Section */
+.match-summary {
+  width: 100vw;
+  max-width: 720px;
+  margin: 0 auto 3rem;
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 123, 255, 0.1);
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.match-summary:hover {
+  box-shadow: 0 20px 45px rgba(0, 123, 255, 0.2);
+}
+
+.match-summary h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #004a80;
+  margin-bottom: 1rem;
+}
+
+.summary-card {
+  background: #f0f9ff;
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 22px rgba(0, 123, 255, 0.15);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+/* Match details spacing */
+.summary-card p {
+  margin: 0.5rem 0;
+}
+
+/* Link to scoreboard */
+.details-link {
+  display: inline-block;
+  margin-top: 1.3rem;
+  color: #007bcc;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.details-link:hover {
+  color: #004a80;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-card {
+    width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .hero {
+    height: 50vh;
+  }
+}
+
+.scoreboard-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7); /* semi-transparent background */
+  color: #fff;
+  z-index: 999999; /* very high to cover everything */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.scoreboard-table {
+  background: #222;
+  border-collapse: collapse;
+  width: 90%;
+  max-width: 700px;
+}
+
+.scoreboard-table th, .scoreboard-table td {
+  border: 1px solid #555;
+  padding: 8px;
+  text-align: center;
+}
+
+.scoreboard-table th {
+  background: #444;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}

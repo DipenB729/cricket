@@ -1,0 +1,1067 @@
+2025-10-22T21:22:26.728206 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 28, Decision: Six, Out: False
+2025-10-22T21:22:31.808155 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 32, Decision: Four, Out: False
+2025-10-22T21:22:33.575330 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 38, Decision: Six, Out: False
+2025-10-24T12:55:26.221567 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: OUT!, Out: True
+2025-10-24T12:56:06.641229 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 4, Decision: Four, Out: False
+2025-10-24T12:56:12.172692 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 8, Decision: Four, Out: False
+2025-10-24T13:01:04.043566 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: OUT!, Out: True
+2025-10-24T13:01:35.732330 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 4, Decision: Four, Out: False
+2025-10-24T13:15:22.093147 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 4, Decision: Four, Out: False
+2025-10-24T13:16:01.104190 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 8, Decision: Four, Out: False
+2025-10-24T13:16:15.960830 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 12, Decision: Four, Out: False
+2025-10-24T13:19:48.765926 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:50.383008 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:52.157706 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:53.859677 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:55.607939 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:57.260576 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:58.604181 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:19:59.941045 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:01.295795 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:02.681541 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:04.069830 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:05.408250 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:06.858373 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:08.834438 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:10.546146 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:12.212482 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:13.709479 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:15.332111 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:17.011283 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:18.515359 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:20.065539 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:21.511671 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:22.861065 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:24.199485 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:25.502998 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:26.974065 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:28.400745 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:29.805606 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:31.229531 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:32.560971 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:46.495135 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:47.922319 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:51.487171 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:20:52.815619 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:03.738301 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:05.326460 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:06.887708 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:08.479884 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:10.067466 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:11.661589 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:13.247405 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:14.590929 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:15.926358 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:17.260620 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:18.617613 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:20.009892 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:26.497382 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:29.557296 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:31.443594 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:36.717310 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:38.109897 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:39.461373 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:40.794806 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:42.118268 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:43.594951 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:45.517025 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:46.907292 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:48.399301 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:49.796565 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:51.235721 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:52.633793 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:54.127786 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:55.520064 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:56.979163 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:58.305615 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:21:59.609138 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:00.948556 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:02.368364 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:03.875054 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:05.347116 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:08.906571 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:10.288772 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:12.351442 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:14.874091 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:16.499453 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:18.058339 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:19.827972 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:21.407144 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:22.980420 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:25.359183 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:27.427855 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:29.548507 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:31.675791 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:33.802144 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:35.700708 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:38.199007 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:40.215407 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:42.278687 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:44.134437 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:45.986498 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:48.233286 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:50.332157 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:52.438694 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:54.680907 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:56.742263 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:22:58.937446 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:01.053905 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:02.934050 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:04.681378 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:06.360525 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:08.016293 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:09.769606 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:11.608209 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:13.390204 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:15.072278 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:16.712107 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:18.507810 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:20.191309 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:21.970023 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:23.601691 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:25.298200 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:27.046989 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:28.719489 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:30.395509 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:32.072556 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:33.738243 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-10-24T13:23:35.400805 - Team: Team Dil, Player1: Batsman, Player2: NonStriker, Score: 0, Decision: No action, Out: False
+2025-11-03T21:31:02.028257 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:11:02.472920 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:11:41.850949 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:14:19.863067 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 4, Decision: Four, Out: False
+2025-11-04T00:14:28.675201 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 8, Decision: Four, Out: False
+2025-11-04T00:20:00.943657 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 12, Decision: Four, Out: False
+2025-11-04T00:24:30.914248 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 12, Decision: OUT!, Out: True
+2025-11-04T00:29:40.358565 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:30:10.045077 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:30:21.032950 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:30:29.778576 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 0, Decision: OUT!, Out: True
+2025-11-04T00:32:53.921038 - Team: Team Dil, Player1: Batsman_Name_Placeholder, Player2: NonStriker_Name_Placeholder, Score: 4, Decision: Four, Out: False
+2025-11-05 06:46:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:46:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:47:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:48:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:49:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:50:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:51:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:52:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:53:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:54:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:45 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:55:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:07 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:19 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:27 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:34 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:38 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:43 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:47 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:48 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:49 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:52 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:55 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:58 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:56:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:02 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:05 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:11 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:14 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:17 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:21 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:22 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:30 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:31 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:32 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:33 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:35 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:36 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:37 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:39 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:40 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:41 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:42 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:44 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:46 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:50 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:51 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:53 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:54 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:56 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:57 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:57:59 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:00 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:01 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:03 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:04 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:06 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:08 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:09 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:10 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:12 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:13 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:15 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:16 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:18 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:20 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:23 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:24 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:25 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:26 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:28 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:29 - Team: Team Dil, Striker: P1, Non-Striker: P2, Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:35 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:36 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:38 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:39 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:40 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:42 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:43 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:44 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:45 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:46 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:48 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:49 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:50 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:51 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:52 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:54 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:56 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:57 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:58 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:58:59 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:01 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:03 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:04 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:06 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:07 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:08 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:10 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:11 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:13 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:14 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:15 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:16 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:17 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:18 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:20 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:21 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:22 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:23 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:25 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:26 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:28 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:29 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:30 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:31 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:32 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:33 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:35 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:36 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:37 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:38 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:39 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:40 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:41 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:43 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:44 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:46 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:48 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:50 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:51 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:52 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:53 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:54 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:56 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:57 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:58 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 06:59:59 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:00 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:02 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:03 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:04 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:06 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:07 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:09 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:10 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:11 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:12 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:14 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:15 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:16 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:17 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:18 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:19 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:20 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:21 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:22 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:23 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:25 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:26 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:28 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:29 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:31 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:32 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:33 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:34 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:36 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:37 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:38 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:40 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:42 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:43 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:45 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:47 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:49 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:50 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:52 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:54 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:55 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:56 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:00:58 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:00 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:02 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:03 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:05 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:07 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:08 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:10 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:11 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:13 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:14 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:16 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:18 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:19 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:21 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:22 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:24 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:25 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:27 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:28 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:30 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:31 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:33 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:35 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:37 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:38 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:40 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:42 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:43 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:44 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:46 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:48 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:49 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:50 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:52 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:54 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:55 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:57 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:01:58 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:00 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:02 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:03 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:05 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:07 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:08 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:10 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:12 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:13 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:15 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:17 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:18 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:20 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:21 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:23 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:25 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:26 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:28 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:30 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:32 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:33 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:35 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:36 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:38 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:40 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:42 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:43 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:45 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:46 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:48 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:49 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:50 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:52 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:53 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:55 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:56 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:58 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:02:59 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:01 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:02 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:04 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:06 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:07 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:09 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:11 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:12 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:14 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:15 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:17 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:18 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:20 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:22 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:24 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:25 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:27 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:28 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:30 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:31 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:33 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:34 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:36 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:37 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:39 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:41 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:42 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:44 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:45 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:47 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:49 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:50 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:51 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:53 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:54 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:56 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:57 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:03:58 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:00 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:01 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:03 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:04 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:05 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:07 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:09 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:10 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:11 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:13 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:15 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:16 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:17 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:19 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:20 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:22 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:23 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:25 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:26 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:27 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:29 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:30 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:31 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:32 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:33 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:34 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:35 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:37 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:38 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:39 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:40 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:41 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:42 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:43 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:45 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:46 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:48 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:04:57 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:05 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:10 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:14 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:16 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:18 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:20 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:23 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:24 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:26 - Score: 0, Run Update: 0, Decision: No run detected
+2025-11-05 07:05:28 - Score: 0, Run Update: 0, Decision: No run detected
